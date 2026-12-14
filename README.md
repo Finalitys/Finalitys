@@ -1,27 +1,5 @@
 <div align="center">
 
-<img src="assets/winter.svg" width="100%" alt="Hi, I'm Finalitys · Let it snow">
-
-### ❄ 会一点
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-
-### ❄ 我喜欢这个
-![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-
-### ❄ Database
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-
-### ❄ 一些工具
-![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white)
-
-### ❄ 我的作品
-[![启封](https://img.shields.io/badge/%E5%90%AF%E5%B0%81-%E4%B8%8D%E8%81%94%E7%BD%91%E7%9A%84%E5%AE%89%E5%8D%93%E8%A7%A3%E5%8E%8B%20App-D97757?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Finalitys/qifeng-v2.1)
+<img src="assets/winter.svg" width="460" alt="Let it snow">
 
 </div>
